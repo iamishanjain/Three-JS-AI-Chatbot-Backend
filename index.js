@@ -36,3 +36,7 @@ app.post("/api/chat", async (req, res) => {
 });
 
 app.listen(4000, () => console.log("Server running on port 4000"));
+
+
+// GEMINI_API_KEY=AIzaSyBPwoOr55AQlztQQRicJ9ggQ8i_L1az1YI
+// PORT=4000
